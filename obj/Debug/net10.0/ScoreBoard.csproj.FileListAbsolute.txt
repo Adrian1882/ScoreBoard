@@ -1,0 +1,14 @@
+C:\Users\adria\ScoreBoard\bin\Debug\net10.0\ScoreBoard.exe
+C:\Users\adria\ScoreBoard\bin\Debug\net10.0\ScoreBoard.deps.json
+C:\Users\adria\ScoreBoard\bin\Debug\net10.0\ScoreBoard.runtimeconfig.json
+C:\Users\adria\ScoreBoard\bin\Debug\net10.0\ScoreBoard.dll
+C:\Users\adria\ScoreBoard\bin\Debug\net10.0\ScoreBoard.pdb
+C:\Users\adria\ScoreBoard\obj\Debug\net10.0\ScoreBoard.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\adria\ScoreBoard\obj\Debug\net10.0\ScoreBoard.AssemblyInfoInputs.cache
+C:\Users\adria\ScoreBoard\obj\Debug\net10.0\ScoreBoard.AssemblyInfo.cs
+C:\Users\adria\ScoreBoard\obj\Debug\net10.0\ScoreBoard.csproj.CoreCompileInputs.cache
+C:\Users\adria\ScoreBoard\obj\Debug\net10.0\ScoreBoard.dll
+C:\Users\adria\ScoreBoard\obj\Debug\net10.0\refint\ScoreBoard.dll
+C:\Users\adria\ScoreBoard\obj\Debug\net10.0\ScoreBoard.pdb
+C:\Users\adria\ScoreBoard\obj\Debug\net10.0\ScoreBoard.genruntimeconfig.cache
+C:\Users\adria\ScoreBoard\obj\Debug\net10.0\ref\ScoreBoard.dll
